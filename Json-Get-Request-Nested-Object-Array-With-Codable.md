@@ -46,7 +46,7 @@ import UIKit
     }
     }
   
-  struct Course: Codable {
+     struct Course: Codable {
     let id: Int?
     let name: String?
     let link, imageURL: String?

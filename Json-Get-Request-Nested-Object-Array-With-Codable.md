@@ -43,7 +43,7 @@ import UIKit
         case coursesMDescription = "description"
         case courses
     }
-   }
+    }
   
   struct Course: Codable {
     let id: Int?
@@ -57,8 +57,6 @@ import UIKit
         case numberOfLessons = "number_of_lessons"
     }
     }
-
-
 
 
     class HomeViewController: UIViewController {

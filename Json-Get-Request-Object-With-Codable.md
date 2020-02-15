@@ -10,18 +10,18 @@ import Foundation
 import UIKit
 
 /*
-{
+        {
    "id":1,
    "name":"Instagram Firebase",
    "link":"https://www.letsbuildthatapp.com/course/instagram-firebase",
    "imageUrl":"https://letsbuildthatapp-videos.s3-us-west-2.amazonaws.com/04782e30-d72a-4917-9d7a-c862226e0a93",
    "number_of_lessons":49
-}
+    }
 */
 
 
 // MARK: - CourseM
-struct CourseM: Codable {
+   struct CourseM: Codable {
     let id: Int?
     let name: String?
     let link, imageURL: String?
@@ -32,13 +32,13 @@ struct CourseM: Codable {
         case imageURL = "imageUrl"
         case numberOfLessons = "number_of_lessons"
     }
-}
+   }
 
 
 
 
 
-class HomeViewController: UIViewController {
+   class HomeViewController: UIViewController {
     
     var course = String()
     
@@ -106,9 +106,9 @@ class HomeViewController: UIViewController {
         homeTableView.dataSource = self
     }
     
-}
+   }
 
-extension HomeViewController: UITableViewDelegate, UITableViewDataSource{
+   extension HomeViewController: UITableViewDelegate, UITableViewDataSource{
     
     
     
@@ -123,7 +123,8 @@ extension HomeViewController: UITableViewDelegate, UITableViewDataSource{
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         
-        let cell = tableView.dequeueReusableCell(withIdentifier: "HomeTableViewCell", for: indexPath) as! HomeTableViewCell
+        let cell = tableView.dequeueReusableCell(withIdentifier: "HomeTableViewCell", for: indexPath) as! 
+   HomeTableViewCell
         
         cell.titleLabel.text = self.course
         
@@ -132,5 +133,5 @@ extension HomeViewController: UITableViewDelegate, UITableViewDataSource{
     }
     
 
-}
+   }
 

@@ -35,6 +35,7 @@ import UIKit
 // MARK: - CoursesM
    
      struct CoursesM: Codable {
+
     let name, coursesMDescription: String?
     let courses: [Course]
     
@@ -46,6 +47,7 @@ import UIKit
     }
   
   struct Course: Codable {
+
     let id: Int?
     let name: String?
     let link, imageURL: String?
